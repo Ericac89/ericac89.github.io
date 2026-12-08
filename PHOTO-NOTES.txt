@@ -1,0 +1,1 @@
+Portfolio card photos use direct Unsplash image URLs; credits link to those URLs. Internet access is required. Photo availability and photographer names are not verified. The cafe stylesheet was recreated because the original CSS was not supplied. Original project HTML is retained with a return link added.
